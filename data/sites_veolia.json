@@ -1,0 +1,92 @@
+{
+  "sites": [
+    {
+      "code_site": "AUB93",
+      "nom": "Site Aubervilliers",
+      "adresse": "Aubervilliers, 93300",
+      "region": "Île-de-France",
+      "type_installation": "Centre de tri et de valorisation",
+      "capacite_tonnes_an": 85000,
+      "icpe_rubriques": ["2710", "2716", "2791"],
+      "certifications": ["ISO 14001", "ISO 9001"],
+      "specialites": ["DIB", "Plastiques", "Papier-carton", "Métaux"]
+    },
+    {
+      "code_site": "LYS69",
+      "nom": "Site Lyon Sud",
+      "adresse": "Saint-Fons, 69190",
+      "region": "Auvergne-Rhône-Alpes",
+      "type_installation": "Centre de traitement des déchets dangereux",
+      "capacite_tonnes_an": 45000,
+      "icpe_rubriques": ["2718", "2790"],
+      "certifications": ["ISO 14001", "ISO 45001"],
+      "specialites": ["Déchets dangereux", "Huiles usagées", "Solvants"]
+    },
+    {
+      "code_site": "MRS13",
+      "nom": "Site Marseille",
+      "adresse": "Fos-sur-Mer, 13270",
+      "region": "PACA",
+      "type_installation": "Unité de valorisation énergétique",
+      "capacite_tonnes_an": 120000,
+      "icpe_rubriques": ["2771", "2910"],
+      "certifications": ["ISO 14001", "ISO 50001"],
+      "specialites": ["Valorisation énergétique", "DIB"]
+    },
+    {
+      "code_site": "BDX33",
+      "nom": "Site Bordeaux",
+      "adresse": "Bassens, 33530",
+      "region": "Nouvelle-Aquitaine",
+      "type_installation": "Plateforme de compostage et méthanisation",
+      "capacite_tonnes_an": 60000,
+      "icpe_rubriques": ["2780", "2781"],
+      "certifications": ["ISO 14001"],
+      "specialites": ["Biodéchets", "Méthanisation", "Compostage"]
+    },
+    {
+      "code_site": "LIL59",
+      "nom": "Site Lille",
+      "adresse": "Halluin, 59250",
+      "region": "Hauts-de-France",
+      "type_installation": "Centre de tri multi-flux",
+      "capacite_tonnes_an": 70000,
+      "icpe_rubriques": ["2714", "2716"],
+      "certifications": ["ISO 14001", "ISO 9001"],
+      "specialites": ["Plastiques", "Papier-carton", "DEEE"]
+    },
+    {
+      "code_site": "NAN44",
+      "nom": "Site Nantes",
+      "adresse": "Couëron, 44220",
+      "region": "Pays de la Loire",
+      "type_installation": "Centre de recyclage matériaux",
+      "capacite_tonnes_an": 55000,
+      "icpe_rubriques": ["2713", "2714"],
+      "certifications": ["ISO 14001"],
+      "specialites": ["Métaux", "DEEE", "Plastiques"]
+    },
+    {
+      "code_site": "STR67",
+      "nom": "Site Strasbourg",
+      "adresse": "Strasbourg, 67100",
+      "region": "Grand Est",
+      "type_installation": "Centre de traitement transfrontalier",
+      "capacite_tonnes_an": 40000,
+      "icpe_rubriques": ["2710", "2718"],
+      "certifications": ["ISO 14001", "ISO 9001"],
+      "specialites": ["DIB", "Déchets dangereux"]
+    },
+    {
+      "code_site": "TLS31",
+      "nom": "Site Toulouse",
+      "adresse": "Toulouse, 31200",
+      "region": "Occitanie",
+      "type_installation": "Centre de tri DIB",
+      "capacite_tonnes_an": 50000,
+      "icpe_rubriques": ["2714", "2716"],
+      "certifications": ["ISO 14001"],
+      "specialites": ["DIB", "Papier-carton"]
+    }
+  ]
+}

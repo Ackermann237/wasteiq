@@ -1,0 +1,123 @@
+{
+  "source": "Code de l'environnement français - Annexe II - Liste européenne des déchets (LoW/EWC)",
+  "derniere_maj": "2024",
+  "categories": [
+    {
+      "code_ewc": "20 03 01",
+      "libelle": "Déchets municipaux en mélange",
+      "famille": "Déchets industriels banals",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Tri", "Valorisation énergétique", "Enfouissement"],
+      "reglementation": "Décret 2016-288 (tri 5 flux obligatoire)"
+    },
+    {
+      "code_ewc": "15 01 01",
+      "libelle": "Emballages en papier/carton",
+      "famille": "Emballages",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Recyclage matière"],
+      "reglementation": "REP Emballages - Citeo"
+    },
+    {
+      "code_ewc": "15 01 02",
+      "libelle": "Emballages en matières plastiques",
+      "famille": "Emballages",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Recyclage matière", "Valorisation énergétique"],
+      "reglementation": "REP Emballages - Citeo, Loi AGEC"
+    },
+    {
+      "code_ewc": "15 01 07",
+      "libelle": "Emballages en verre",
+      "famille": "Emballages",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Recyclage matière"],
+      "reglementation": "REP Emballages - Citeo"
+    },
+    {
+      "code_ewc": "17 04 05",
+      "libelle": "Fer et acier",
+      "famille": "Déchets métalliques",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Recyclage matière", "Refonte"],
+      "reglementation": "Règlement européen statut de fin de déchet (UE 333/2011)"
+    },
+    {
+      "code_ewc": "17 04 07",
+      "libelle": "Métaux non-ferreux en mélange",
+      "famille": "Déchets métalliques",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Tri", "Recyclage matière"],
+      "reglementation": "Règlement européen statut de fin de déchet"
+    },
+    {
+      "code_ewc": "20 01 08",
+      "libelle": "Déchets biodégradables de cuisine et de cantine",
+      "famille": "Biodéchets",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Compostage", "Méthanisation"],
+      "reglementation": "Loi AGEC - tri à la source obligatoire depuis 2024"
+    },
+    {
+      "code_ewc": "13 02 05",
+      "libelle": "Huiles moteur, transmission et lubrification minérales non chlorées",
+      "famille": "Huiles usagées",
+      "dangereux": true,
+      "valorisable": true,
+      "filieres_traitement": ["Régénération", "Valorisation énergétique"],
+      "reglementation": "REP Huiles - Code de l'environnement art. R543-3"
+    },
+    {
+      "code_ewc": "13 02 06",
+      "libelle": "Huiles moteur, transmission et lubrification synthétiques",
+      "famille": "Huiles usagées",
+      "dangereux": true,
+      "valorisable": true,
+      "filieres_traitement": ["Régénération", "Valorisation énergétique"],
+      "reglementation": "REP Huiles"
+    },
+    {
+      "code_ewc": "14 06 02",
+      "libelle": "Autres solvants et mélanges de solvants halogénés",
+      "famille": "Solvants",
+      "dangereux": true,
+      "valorisable": false,
+      "filieres_traitement": ["Incinération haute température", "Traitement physico-chimique"],
+      "reglementation": "Arrêté du 29 février 2012 - ICPE rubrique 2718"
+    },
+    {
+      "code_ewc": "16 06 01",
+      "libelle": "Accumulateurs au plomb",
+      "famille": "Piles et accumulateurs",
+      "dangereux": true,
+      "valorisable": true,
+      "filieres_traitement": ["Recyclage matière (plomb)", "Neutralisation acide"],
+      "reglementation": "REP Piles et accumulateurs - Screlec/Corepile"
+    },
+    {
+      "code_ewc": "16 02 14",
+      "libelle": "Équipements mis au rebut (DEEE)",
+      "famille": "Déchets électroniques",
+      "dangereux": false,
+      "valorisable": true,
+      "filieres_traitement": ["Démantèlement", "Recyclage matière", "Réemploi"],
+      "reglementation": "REP DEEE - Ecosystem, Ecologic"
+    },
+    {
+      "code_ewc": "17 06 05",
+      "libelle": "Matériaux de construction contenant de l'amiante",
+      "famille": "Amiante",
+      "dangereux": true,
+      "valorisable": false,
+      "filieres_traitement": ["Vitrification", "Enfouissement ISDD classe 1"],
+      "reglementation": "Code du travail R4412-94 et suivants, ICPE 2760"
+    }
+  ]
+}

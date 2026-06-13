@@ -1,0 +1,14 @@
+﻿code_ewc,libelle,famille,dangereux,valorisable,filieres_traitement,reglementation
+20 03 01,Déchets municipaux en mélange,Déchets industriels banals,0,1,Tri | Valorisation énergétique | Enfouissement,Décret 2016-288 (tri 5 flux obligatoire)
+15 01 01,Emballages en papier/carton,Emballages,0,1,Recyclage matière,REP Emballages - Citeo
+15 01 02,Emballages en matières plastiques,Emballages,0,1,Recyclage matière | Valorisation énergétique,"REP Emballages - Citeo, Loi AGEC"
+15 01 07,Emballages en verre,Emballages,0,1,Recyclage matière,REP Emballages - Citeo
+17 04 05,Fer et acier,Déchets métalliques,0,1,Recyclage matière | Refonte,Règlement européen statut de fin de déchet (UE 333/2011)
+17 04 07,Métaux non-ferreux en mélange,Déchets métalliques,0,1,Tri | Recyclage matière,Règlement européen statut de fin de déchet
+20 01 08,Déchets biodégradables de cuisine et de cantine,Biodéchets,0,1,Compostage | Méthanisation,Loi AGEC - tri à la source obligatoire depuis 2024
+13 02 05,"Huiles moteur, transmission et lubrification minérales non chlorées",Huiles usagées,1,1,Régénération | Valorisation énergétique,REP Huiles - Code de l'environnement art. R543-3
+13 02 06,"Huiles moteur, transmission et lubrification synthétiques",Huiles usagées,1,1,Régénération | Valorisation énergétique,REP Huiles
+14 06 02,Autres solvants et mélanges de solvants halogénés,Solvants,1,0,Incinération haute température | Traitement physico-chimique,Arrêté du 29 février 2012 - ICPE rubrique 2718
+16 06 01,Accumulateurs au plomb,Piles et accumulateurs,1,1,Recyclage matière (plomb) | Neutralisation acide,REP Piles et accumulateurs - Screlec/Corepile
+16 02 14,Équipements mis au rebut (DEEE),Déchets électroniques,0,1,Démantèlement | Recyclage matière | Réemploi,"REP DEEE - Ecosystem, Ecologic"
+17 06 05,Matériaux de construction contenant de l'amiante,Amiante,1,0,Vitrification | Enfouissement ISDD classe 1,"Code du travail R4412-94 et suivants, ICPE 2760"

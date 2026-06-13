@@ -1,0 +1,9 @@
+﻿code_site,nom,adresse,region,type_installation,capacite_tonnes_an,icpe_rubriques,certifications,specialites
+AUB93,Site Aubervilliers,"Aubervilliers, 93300",Île-de-France,Centre de tri et de valorisation,85000,2710 | 2716 | 2791,ISO 14001 | ISO 9001,DIB | Plastiques | Papier-carton | Métaux
+LYS69,Site Lyon Sud,"Saint-Fons, 69190",Auvergne-Rhône-Alpes,Centre de traitement des déchets dangereux,45000,2718 | 2790,ISO 14001 | ISO 45001,Déchets dangereux | Huiles usagées | Solvants
+MRS13,Site Marseille,"Fos-sur-Mer, 13270",PACA,Unité de valorisation énergétique,120000,2771 | 2910,ISO 14001 | ISO 50001,Valorisation énergétique | DIB
+BDX33,Site Bordeaux,"Bassens, 33530",Nouvelle-Aquitaine,Plateforme de compostage et méthanisation,60000,2780 | 2781,ISO 14001,Biodéchets | Méthanisation | Compostage
+LIL59,Site Lille,"Halluin, 59250",Hauts-de-France,Centre de tri multi-flux,70000,2714 | 2716,ISO 14001 | ISO 9001,Plastiques | Papier-carton | DEEE
+NAN44,Site Nantes,"Couëron, 44220",Pays de la Loire,Centre de recyclage matériaux,55000,2713 | 2714,ISO 14001,Métaux | DEEE | Plastiques
+STR67,Site Strasbourg,"Strasbourg, 67100",Grand Est,Centre de traitement transfrontalier,40000,2710 | 2718,ISO 14001 | ISO 9001,DIB | Déchets dangereux
+TLS31,Site Toulouse,"Toulouse, 31200",Occitanie,Centre de tri DIB,50000,2714 | 2716,ISO 14001,DIB | Papier-carton
